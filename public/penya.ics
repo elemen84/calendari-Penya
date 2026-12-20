@@ -432,10 +432,10 @@ DTEND:20261216T210000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105484@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
-SUMMARY:🏀 Unicaja – Penya · Liga Endesa J13
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
+SUMMARY:✅ FINALITZAT · 🏀 Unicaja – Penya · Liga Endesa J13
 DESCRIPTION:🏆 Liga Endesa\nJornada 13\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
   Basket\n   12 PJ · 9 G · 3 P · PF 1225 · PC 1079 · +146\n\n3. Barça
@@ -444,18 +444,18 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 13\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20261219T183000Z
 DTEND:20261219T203000Z
@@ -476,9 +476,9 @@ DTEND:20261223T184500Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105492@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Penya – Kids&Us Manresa · Liga Endesa J14
 DESCRIPTION:🏆 Liga Endesa\nJornada 14\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -488,27 +488,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 14\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20261227T110000Z
 DTEND:20261227T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105504@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 UCAM Murcia – Penya · Liga Endesa J15
 DESCRIPTION:🏆 Liga Endesa\nJornada 15\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -518,27 +518,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 15\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20261230T200000Z
 DTEND:20261230T220000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105516@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Penya – Leyma Coruña · Liga Endesa J16
 DESCRIPTION:🏆 Liga Endesa\nJornada 16\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -548,27 +548,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 16\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270103T160000Z
 DTEND:20270103T180000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105519@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Penya – iLERNA Lleida · Liga Endesa J17
 DESCRIPTION:🏆 Liga Endesa\nJornada 17\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -578,27 +578,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 17\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270109T183000Z
 DTEND:20270109T203000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105531@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Surne Bilbao – Penya · Liga Endesa J18
 DESCRIPTION:🏆 Liga Endesa\nJornada 18\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -608,27 +608,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 18\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270117T110000Z
 DTEND:20270117T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105545@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Barça – Penya · Liga Endesa J19
 DESCRIPTION:🏆 Liga Endesa\nJornada 19\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -638,27 +638,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 19\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270124T180000Z
 DTEND:20270124T200000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105550@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Penya – FIATC Girona · Liga Endesa J20
 DESCRIPTION:🏆 Liga Endesa\nJornada 20\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -668,27 +668,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 20\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270131T110000Z
 DTEND:20270131T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105562@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Valencia Basket – Penya · Liga Endesa J21
 DESCRIPTION:🏆 Liga Endesa\nJornada 21\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -698,27 +698,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 21\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270207T170000Z
 DTEND:20270207T190000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105567@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Penya – Río Breogán · Liga Endesa J22
 DESCRIPTION:🏆 Liga Endesa\nJornada 22\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -728,27 +728,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 22\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270214T110000Z
 DTEND:20270214T130000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105579@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Penya – Unicaja · Liga Endesa J23
 DESCRIPTION:🏆 Liga Endesa\nJornada 23\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -758,27 +758,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 23\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270307T160000Z
 DTEND:20270307T180000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105587@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Casademont Zaragoza – Penya · Liga Endesa J24
 DESCRIPTION:🏆 Liga Endesa\nJornada 24\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -788,27 +788,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 24\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270314T200000Z
 DTEND:20270314T220000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105592@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Monbus Obradoiro – Penya · Liga Endesa J25
 DESCRIPTION:🏆 Liga Endesa\nJornada 25\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -818,27 +818,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 25\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270320T173000Z
 DTEND:20270320T193000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105600@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Penya – Recoletas Salud San Pablo Burgos · Liga Endesa J26
 DESCRIPTION:🏆 Liga Endesa\nJornada 26\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -848,27 +848,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 26\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270327T170000Z
 DTEND:20270327T190000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105615@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Penya – Real Madrid · Liga Endesa J27
 DESCRIPTION:🏆 Liga Endesa\nJornada 27\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -878,27 +878,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 27\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270404T150000Z
 DTEND:20270404T170000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105622@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 iLERNA Lleida – Penya · Liga Endesa J28
 DESCRIPTION:🏆 Liga Endesa\nJornada 28\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -908,27 +908,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 28\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270411T100000Z
 DTEND:20270411T120000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105633@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Penya – La Laguna Tenerife · Liga Endesa J29
 DESCRIPTION:🏆 Liga Endesa\nJornada 29\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -938,27 +938,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 29\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270418T150000Z
 DTEND:20270418T170000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105639@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 MoraBanc Andorra – Penya · Liga Endesa J30
 DESCRIPTION:🏆 Liga Endesa\nJornada 30\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -968,27 +968,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 30\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270425T100000Z
 DTEND:20270425T120000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105651@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Penya – Kosner Baskonia · Liga Endesa J31
 DESCRIPTION:🏆 Liga Endesa\nJornada 31\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -998,27 +998,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 31\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270502T150000Z
 DTEND:20270502T170000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105658@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Leyma Coruña – Penya · Liga Endesa J32
 DESCRIPTION:🏆 Liga Endesa\nJornada 32\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -1028,27 +1028,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 32\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270509T100000Z
 DTEND:20270509T120000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105669@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Penya – UCAM Murcia · Liga Endesa J33
 DESCRIPTION:🏆 Liga Endesa\nJornada 33\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -1058,27 +1058,27 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 33\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART:20270516T150000Z
 DTEND:20270516T170000Z
 END:VEVENT
 BEGIN:VEVENT
 UID:liga-endesa:2026-27:105677@penya-calendar
-DTSTAMP:20261219T100120Z
-LAST-MODIFIED:20261219T100120Z
-SEQUENCE:63
+DTSTAMP:20261220T100752Z
+LAST-MODIFIED:20261220T100752Z
+SEQUENCE:64
 SUMMARY:🏀 Kids&Us Manresa – Penya · Liga Endesa J34
 DESCRIPTION:🏆 Liga Endesa\nJornada 34\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  drid\n   12 PJ · 12 G · 0 P · PF 1279 · PC 1034 · +245\n\n2. Valencia
@@ -1088,18 +1088,18 @@ DESCRIPTION:🏆 Liga Endesa\nJornada 34\n\n📊 CLASSIFICACIÓ\n1. Real Ma
  · 8 G · 4 P · PF 1051 · PC 989 · +62\n\n6. Bilbao Basket\n   12 PJ ·
   8 G · 4 P · PF 1107 · PC 1093 · +14\n\n7. Zaragoza\n   12 PJ · 7 G 
  · 5 P · PF 1108 · PC 1078 · +30\n\n8. Girona\n   12 PJ · 7 G · 5 P 
- · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   12 PJ · 6 G · 6 P · 
- PF 1080 · PC 1069 · +11\n\n10. Breogán\n   12 PJ · 6 G · 6 P · PF 12
- 48 · PC 1250 · -2\n\n11. Unicaja\n   12 PJ · 5 G · 7 P · PF 1045 · P
- C 1020 · +25\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
+ · PF 1073 · PC 1114 · -41\n\n9. UCAM Murcia\n   13 PJ · 7 G · 6 P · 
+ PF 1184 · PC 1149 · +35\n\n10. Unicaja\n   13 PJ · 6 G · 7 P · PF 116
+ 0 · PC 1118 · +42\n\n11. Breogán\n   13 PJ · 6 G · 7 P · PF 1339 · 
+ PC 1345 · -6\n\n12. Obradoiro\n   12 PJ · 5 G · 7 P · PF 1062 · PC 11
  41 · -79\n\n13. Manresa\n   12 PJ · 5 G · 7 P · PF 1071 · PC 1174 · 
- -103\n\n14. Joventut Badalona\n   12 PJ · 4 G · 8 P · PF 1056 · PC 106
- 1 · -5\n\n15. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -1
- 07\n\n16. San Pablo Burgos\n   12 PJ · 3 G · 9 P · PF 1069 · PC 1129 
- · -60\n\n17. Lleida\n   12 PJ · 2 G · 10 P · PF 1085 · PC 1231 · -14
- 6\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n\
- nFont: ACB\nActualitzat: 19/12/2026 11:01\nFont oficial: https://www.acb.c
- om/es/liga/calendario
+ -103\n\n14. Coruña\n   12 PJ · 4 G · 8 P · PF 1110 · PC 1217 · -107\
+ n\n15. Joventut Badalona\n   13 PJ · 4 G · 9 P · PF 1154 · PC 1176 · 
+ -22\n\n16. San Pablo Burgos\n   13 PJ · 3 G · 10 P · PF 1149 · PC 1233
+  · -84\n\n17. Lleida\n   13 PJ · 3 G · 10 P · PF 1180 · PC 1322 · -1
+ 42\n\n18. Andorra\n   12 PJ · 1 G · 11 P · PF 1051 · PC 1203 · -152\n
+ \nFont: ACB\nActualitzat: 20/12/2026 11:07\nFont oficial: https://www.acb.
+ com/es/liga/calendario
 STATUS:CONFIRMED
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
