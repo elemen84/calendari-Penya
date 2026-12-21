@@ -1,0 +1,188 @@
+{
+  "captured_at": "2026-12-21T12:48:28.332124+01:00",
+  "round_number": 13,
+  "rows": [
+    {
+      "losses": 0,
+      "matches_played": 13,
+      "point_difference": 251,
+      "points_against": 1118,
+      "points_for": 1369,
+      "position": 1,
+      "team": "Real Madrid",
+      "wins": 13
+    },
+    {
+      "losses": 4,
+      "matches_played": 13,
+      "point_difference": 140,
+      "points_against": 1176,
+      "points_for": 1316,
+      "position": 2,
+      "team": "Valencia Basket",
+      "wins": 9
+    },
+    {
+      "losses": 4,
+      "matches_played": 13,
+      "point_difference": 95,
+      "points_against": 1118,
+      "points_for": 1213,
+      "position": 3,
+      "team": "Kosner Baskonia",
+      "wins": 9
+    },
+    {
+      "losses": 4,
+      "matches_played": 13,
+      "point_difference": 68,
+      "points_against": 1080,
+      "points_for": 1148,
+      "position": 4,
+      "team": "La Laguna Tenerife",
+      "wins": 9
+    },
+    {
+      "losses": 4,
+      "matches_played": 13,
+      "point_difference": 15,
+      "points_against": 1184,
+      "points_for": 1199,
+      "position": 5,
+      "team": "Surne Bilbao",
+      "wins": 9
+    },
+    {
+      "losses": 5,
+      "matches_played": 13,
+      "point_difference": 85,
+      "points_against": 1178,
+      "points_for": 1263,
+      "position": 6,
+      "team": "Barça",
+      "wins": 8
+    },
+    {
+      "losses": 5,
+      "matches_played": 13,
+      "point_difference": -40,
+      "points_against": 1205,
+      "points_for": 1165,
+      "position": 7,
+      "team": "FIATC Girona",
+      "wins": 8
+    },
+    {
+      "losses": 6,
+      "matches_played": 13,
+      "point_difference": 35,
+      "points_against": 1149,
+      "points_for": 1184,
+      "position": 8,
+      "team": "UCAM Murcia",
+      "wins": 7
+    },
+    {
+      "losses": 6,
+      "matches_played": 13,
+      "point_difference": 24,
+      "points_against": 1168,
+      "points_for": 1192,
+      "position": 9,
+      "team": "Casademont Zaragoza",
+      "wins": 7
+    },
+    {
+      "losses": 7,
+      "matches_played": 13,
+      "point_difference": 42,
+      "points_against": 1118,
+      "points_for": 1160,
+      "position": 10,
+      "team": "Unicaja",
+      "wins": 6
+    },
+    {
+      "losses": 7,
+      "matches_played": 13,
+      "point_difference": -6,
+      "points_against": 1345,
+      "points_for": 1339,
+      "position": 11,
+      "team": "Río Breogán",
+      "wins": 6
+    },
+    {
+      "losses": 7,
+      "matches_played": 13,
+      "point_difference": -67,
+      "points_against": 1220,
+      "points_for": 1153,
+      "position": 12,
+      "team": "Monbus Obradoiro",
+      "wins": 6
+    },
+    {
+      "losses": 8,
+      "matches_played": 13,
+      "point_difference": -104,
+      "points_against": 1266,
+      "points_for": 1162,
+      "position": 13,
+      "team": "Kids&Us Manresa",
+      "wins": 5
+    },
+    {
+      "losses": 9,
+      "matches_played": 13,
+      "point_difference": -22,
+      "points_against": 1176,
+      "points_for": 1154,
+      "position": 14,
+      "team": "Asisa Joventut",
+      "wins": 4
+    },
+    {
+      "losses": 9,
+      "matches_played": 13,
+      "point_difference": -119,
+      "points_against": 1308,
+      "points_for": 1189,
+      "position": 15,
+      "team": "Leyma Coruña",
+      "wins": 4
+    },
+    {
+      "losses": 10,
+      "matches_played": 13,
+      "point_difference": -84,
+      "points_against": 1233,
+      "points_for": 1149,
+      "position": 16,
+      "team": "Recoletas Salud San Pablo Burgos",
+      "wins": 3
+    },
+    {
+      "losses": 10,
+      "matches_played": 13,
+      "point_difference": -142,
+      "points_against": 1322,
+      "points_for": 1180,
+      "position": 17,
+      "team": "iLERNA Lleida",
+      "wins": 3
+    },
+    {
+      "losses": 12,
+      "matches_played": 13,
+      "point_difference": -171,
+      "points_against": 1303,
+      "points_for": 1132,
+      "position": 18,
+      "team": "MoraBanc Andorra",
+      "wins": 1
+    }
+  ],
+  "season": "2026-27",
+  "source_url": "https://api2.acb.com/api/seasondata/Competition/standings?competitionId=1&editionId=91&roundId=6027"
+}
