@@ -26,9 +26,9 @@
       "sequence": 2
     },
     "bcl:2026-27:136318@penya-calendar": {
-      "fingerprint": "ba5829f0a440dd205548519f7a54ebfe41272e5ed91cd962f4cb0ab2b949dabf",
-      "last_modified": "2026-12-18T10:32:19.809797+00:00",
-      "sequence": 2
+      "fingerprint": "126c87e3ef544d95239e9923eadfd2b5d8c8494524541cfc7180e971326a7977",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 3
     },
     "liga-endesa:2026-27:105378@penya-calendar": {
       "fingerprint": "7a3c14c7ed04a57322303e17b7097dcbf810aa5e38d6f10a9abba169008212e9",
@@ -96,109 +96,109 @@
       "sequence": 65
     },
     "liga-endesa:2026-27:105492@penya-calendar": {
-      "fingerprint": "de3dddbc2e9c4603f45c816ad60664b1f71669d2ee552c3a444b9b202501409a",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "904a12823d87e63b8401234d5d368bb2d5d134166f7474a2b1952abddd8797ba",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105504@penya-calendar": {
-      "fingerprint": "d44da18215a63c2a25e2df5165a7bf3a247d0eb2bdaf4c298aee64589bb7b463",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "17ad4fe8be8eade28fa02a537bfa46a8ddceda3fa7dae3eae5cbd48a36ae6b8a",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105516@penya-calendar": {
-      "fingerprint": "691728e13099c3583a521c6496cc9e183718c6ef510fead0cc4b2f1552172250",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "10ce0b62a679eb62829332f2350fe133d05b0a3fc8dc7fa6681b90d6cbef503a",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105519@penya-calendar": {
-      "fingerprint": "46ab1d9e96ab07358d80498a4552d051b167cee554f83cb24837cb77be7a4fae",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "f6e26c20b9978289355a27482bdb10a0cd6476d2c66a325811733b8612599da4",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105531@penya-calendar": {
-      "fingerprint": "054609d0b3d971e98e98ee07af1d5954eecbdfa785784a39d7efe82ec9221f0a",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "af3f812b9fd5d9a44bae7f22da556a29172b25fa438622bc36dddb57c7b97e25",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105545@penya-calendar": {
-      "fingerprint": "3bd7774fa6a56cc14cd70f0ad51aeb038d1b7f4abdc398919d0082a71734debb",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "aa5556e3c269c84a2abf614a5b1e89b44b2632ba477a942abecf25beaf878417",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105550@penya-calendar": {
-      "fingerprint": "acae2a81133dd89bc4862bf172eb9f3868635fbd8126c4cc2caf3fed598f386d",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "564e0c5e9c39790c813b8f641eac13ded217fb602f11dfd9bc708fc98e2d3f5c",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105562@penya-calendar": {
-      "fingerprint": "14efcd2004e01c059d1df8d850a1f66606bf416728f96efe9ae4d25909e27455",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "af8ce07844b5d72e67416cc3ca5b426b258c682daf369a573c31a00e43e32a4a",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105567@penya-calendar": {
-      "fingerprint": "4417dded717b8c33833508678ba10a4f661ebc5cf49f99c791b394e504e1999e",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "c61c4abe430146f8235dac993dce26c60474eadbddcc1197a917893c27b46428",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105579@penya-calendar": {
-      "fingerprint": "46dbb18fb69f21094ac953e4a3d486d36fc1ea5d77d26f06fd26f4275b07e7e9",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "850cab121e54702cb08fa06be50ca622df47bf5d2c3906467362877ca1c877f5",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105587@penya-calendar": {
-      "fingerprint": "44b41446adc2df067a6607bfd5823443ff9187c6a373e49b4e94e7031d229b94",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "3b24ab078fa4bb9d37c7368fa125b69684f0a7a3a004e9623fc5560184b844cc",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105592@penya-calendar": {
-      "fingerprint": "932abfd84a636fdc0e8691ef78aa1c6e6eb371dcd44f867a016223914ec33bf4",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "89e1e1cb4c63b95d1b1cbc27168c97d7cf0ec5cf32338d258d7608946439e574",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105600@penya-calendar": {
-      "fingerprint": "b696e2cb4d7ce1798514365c786ccfacbb70d46dd2ffcd4648cab6fc4e535a51",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "3a78dd2c5aa4f40da765a7af9b3662876d6c6ffb03b952d8b686d35890c13e50",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105615@penya-calendar": {
-      "fingerprint": "429ba2aea6d2121507c9cb93785237874a4b460eb3259d18931b884b1ec7a1a9",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "e7d63cebdd55660b5a4f396b441b2d003a18cdc0b1510cb0592e02043538f5b5",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105622@penya-calendar": {
-      "fingerprint": "a90753e3336a94e77bcef07351c35c94ecfad9b455f1c1d795180ff86c66b844",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "1ea0010c59f9c6d6ab2e0f06e02fadaf31e3725036e8993db000952ba9f818ca",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105633@penya-calendar": {
-      "fingerprint": "e7f3b5a6e26fabc8135ecdd04551f5da4dc8ed7a7e9ceb9cc955162b64cd94ab",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "45c20f8b2ffbec9024d8a0d97e04efb42a2b6de9be1b614a848600d17cea5571",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105639@penya-calendar": {
-      "fingerprint": "3b5eacc4c10939e38d52ddde1445d31464f2843eec46ab88235623bee83ff639",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "8e02f6231a91467da70fe2f2be78368c1b79dbef9da0fc0687cbe7b730d28189",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105651@penya-calendar": {
-      "fingerprint": "c3bc16893252bc4c3997473e4e9995442e9d11fa24dfc618ecaac6c3364012e4",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "ad850bac6a7f5801aef8ffab2d9e33cef45850c941fadf1ffcddf34f309ef3e6",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105658@penya-calendar": {
-      "fingerprint": "d7336d7df9a8eb7e79aa1da43ed03753c69b413bacb486ab54f1a3c79359edaa",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "72b87b68ece4d89ea97e7f95a455b9811a923891a8807f4ea84171dbc7612b21",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105669@penya-calendar": {
-      "fingerprint": "4b5f2129c51c4f80d66716d121df591513392e95a5a138a6c647c1146993a96a",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "cd614f45b43f0971dc6a763eeb392b4acf721983dbd4707d69df0a7e8af3eac6",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     },
     "liga-endesa:2026-27:105677@penya-calendar": {
-      "fingerprint": "a9dc9194a6625c16466e4f871615c8910b0a0c13908d99a89007053d4c882762",
-      "last_modified": "2026-12-23T11:28:06.228551+00:00",
-      "sequence": 67
+      "fingerprint": "1f0788280e494973911cb78947b2196fd06d9b8cce3fb23ade5f953cc1f3118b",
+      "last_modified": "2026-12-24T11:28:12.829789+00:00",
+      "sequence": 68
     }
   },
   "schema_version": 2
